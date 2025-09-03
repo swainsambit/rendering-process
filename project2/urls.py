@@ -20,5 +20,6 @@ from app.views import *
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('sambit/' , sambit ,name='sambit')
+    path('sambit/' , sambit ,name='sambit'),
+    path('swain/',swain,name='swain')
 ]
